@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="stylesheet" href="style.css">
+
+  <title>Mytra Bag</title>
+</head>
+
+<body>
+
+  <h1>Mytra Bag</h1>
+
+  <p id="cart-summary">Your bag has 0 items</p>
+
+  <button class="bag-button" onclick="
+    cartQuantity = cartQuantity + 1;
+    document.querySelector('#cart-summary').innerText =
+      `Your bag has ${cartQuantity} items`;
+  ">
+    Add to Bag
+  </button>
+
+  <button class="wish-button" onclick="
+    alert('Item has been added to the wishlist');
+  ">
+    Move to Wishlist
+  </button>
+
+  <button class="bag-button" onclick="
+    alert('Item has been added to the bag');
+  ">
+    Add 1+1 Sale Item
+  </button>
+
+  <script>
+    let cartQuantity = 0;
+  </script>
+
+</body>
+</html>

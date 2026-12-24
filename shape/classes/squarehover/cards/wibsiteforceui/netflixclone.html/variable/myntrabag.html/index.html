@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  
+   <link rel="stylesheet" href="style.css">
+  <title>myntra bag</title>
+  
+</head>
+<body>
+  <botton class="bag-button" onclick="
+    cartqunatity=cartqunatity+1;
+     document.querySelector('#cart-summary').
+     innertext ='your bag has '${cartqunatity} items`;
+  
+  
+  ">add to bag</botton>
+
+
+  <button class="wish-button" onclick="
+  alert('item has been added to the wishlist')"> move to wishlist</button>
+
+   <botton class="bag-button" onclick="alert('item has been added to bag');
+  ">add 1+1 sale item</botton>
+
+  <h1 id="cart-summary"></h1>
+
+  
+    <script>
+     let cartqunatity =0;
+     document.querySelector('#cart-summary').
+     innertext ='your bag has '${cartqunatity} items`;
+    </script>
+  
+  
+</body>
+</html>
